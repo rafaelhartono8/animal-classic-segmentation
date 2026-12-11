@@ -4,7 +4,7 @@ Classical computer vision pipeline for segmenting occluded iguana instances usin
 
 ## Overview
 
-This project was particularly challenging because we were required to rely on classical image processing, manually tuning parameters for each individual image. Occlusions from enclosure bars and varying lighting required careful calibration of color channels, thresholding, morphology, and contour selection to isolate target instances accurately.
+This project was particularly challenging because required to rely on classical image processing, manually tuning parameters for each individual image. Occlusions from enclosure bars and varying lighting required careful calibration of color channels, thresholding, morphology, and contour selection to isolate target instances accurately.
 
 ## Pipeline Stages
 
